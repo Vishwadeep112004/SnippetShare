@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Share Tech Mono', monospace;
+}
+
+body {
+    background: #000;
+    color: #0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* full viewport */
+    overflow: hidden; /* hide outer scrollbar */
+}
+
+/* Container fits popup height */
+.container {
+    background: rgba(0, 255, 0, 0.05);
+    border: 1px solid #0f0;
+    border-radius: 12px;
+    padding: 1rem;
+    width: 380px; /* fits typical popup width */
+    max-height: 500px; /* set max height for popup */
+    overflow-y: auto; /* scroll inside container */
+    box-shadow: 0 0 20px #0f0;
+    height: 100%;
+}
+
+/* Headings */
+h3, h4 {
+    color: #0f0;
+    text-shadow: 0 0 6px #0f0;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    font-size: 0.95rem; /* smaller font for popup */
+}
+
+/* Inputs */
+.input-field {
+    width: 100%;
+    padding: 6px 8px;
+    margin-bottom: 0.8rem;
+    border: 1px solid #0f0;
+    border-radius: 6px;
+    background: #000;
+    color: #0f0;
+    font-size: 0.85rem;
+}
+
+.input-field::placeholder {
+    color: #0a0;
+}
+
+/* Textareas */
+.code-field {
+    width: 100%;
+    padding: 6px 8px;
+    margin-bottom: 0.8rem;
+    border: 1px solid #0f0;
+    border-radius: 6px;
+    background: #000;
+    color: #0f0;
+    font-size: 0.85rem;
+    resize: none;
+    min-height: 70px;
+}
+
+.code-field::placeholder {
+    color: #0a0;
+}
+
+/* Buttons */
+.btn {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #0f0;
+    border-radius: 6px;
+    background: #000;
+    color: #0f0;
+    font-weight: bold;
+    cursor: pointer;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    text-shadow: 0 0 4px #0f0;
+    box-shadow: 0 0 8px #0f0, inset 0 0 5px #0f0;
+    margin-bottom: 0.8rem;
+    transition: all 0.3s ease-in-out;
+}
+
+.btn:hover {
+    background: #0f0;
+    color: #000;
+    box-shadow: 0 0 20px #0f0, 0 0 40px #0f0, 0 0 60px #0f0;
+}
+
+/* Analysis box */
+.analysis {
+    background: rgba(0, 255, 0, 0.08);
+    padding: 6px;
+    border-radius: 6px;
+    min-height: 50px;
+    font-size: 0.8rem;
+    margin-bottom: 0.8rem;
+    overflow-y: auto;
+}
+
+/* Scrollbar styling inside container */
+.container::-webkit-scrollbar {
+    width: 6px;
+}
+
+.container::-webkit-scrollbar-thumb {
+    background: #0f0;
+    border-radius: 3px;
+}
+.analysis,
+h4 {
+    display: none;
+}

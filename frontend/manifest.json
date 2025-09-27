@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "SnippetShare",
+  "version": "1.0",
+  "description": "A simple extension to save and share code snippets.",
+  "action": {
+    "default_popup": "html_files/popup.html",
+    "default_icon": {
+      "16": "image16.png",
+      "48": "image48.png",
+      "128": "image128.png"
+    }
+  },
+  "icon": {
+    "16": "image16.png",
+    "48": "image48.png",
+    "128": "image128.png"
+  }
+}
+
+
+

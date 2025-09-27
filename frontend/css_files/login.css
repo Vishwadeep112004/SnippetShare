@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Share Tech Mono', monospace; }
+
+body {
+  background: #000;
+  display: flex; justify-content: center; align-items: center;
+  height: 100vh; color: #0f0;
+}
+
+.container {
+  background: rgba(0, 255, 0, 0.05);
+  border: 1px solid #0f0;
+  padding: 2rem;
+  border-radius: 10px;
+  width: 350px;
+  text-align: center;
+  box-shadow: 0 0 15px #0f0;
+  height: 100%;
+}
+
+h2 { margin-bottom: 1.5rem; color: #0f0; text-shadow: 0 0 8px #0f0; }
+
+.input {
+  width: 100%; padding: 12px; margin-bottom: 1rem;
+  border: 1px solid #0f0;
+  border-radius: 6px;
+  background: #000;
+  color: #0f0;
+}
+
+.input:focus { outline: none; box-shadow: 0 0 10px #0f0; }
+
+.btn-login {
+  width: 100%; padding: 12px;
+  border: none; border-radius: 6px;
+  background: #0f0; color: #000;
+  font-weight: bold; cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-login:hover { background: #000; color: #0f0; border: 1px solid #0f0; }
+
+.footer { margin-top: 1rem; color: #0f0; }
+.footer a { color: #0f0; text-decoration: none; }
+.footer a:hover { text-shadow: 0 0 6px #0f0; }
